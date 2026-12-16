@@ -55,61 +55,78 @@
 
   /* ---------- views ---------- */
   function viewHome() {
-    var totalL = 0, totalV = 0, totalF = 0;
-    var cards = DATA.courses.map(function (c, i) {
-      var k = counts(c);
-      totalL += k.l; totalV += k.v; totalF += k.f;
-      return '<a class="card" href="#/c/' + i + '">' +
-        '<div class="sub">' + esc(c.subject) + '</div>' +
-        '<div class="ttl">' + esc(c.title) + '</div>' +
-        '<div class="who">' + esc(c.teacher) + '</div>' +
-        '<div class="meta">' +
-        '<span class="pill">' + num(k.l) + ' حصة</span>' +
-        '<span class="pill">' + num(k.v) + ' فيديو</span>' +
-        '<span class="pill">' + num(k.f) + ' ملف</span>' +
-        '</div></a>';
+    var cards = DATA.subjects.map(function (s, i) {
+      var t = s.teachers.length, c = 0, l = 0;
+      s.teachers.forEach(function (tt) { c += tt.chapters.length; tt.chapters.forEach(function (cc) { l += cc.lessons.length; }); });
+      return '<a class="card" href="#/s/' + i + '">' +
+        '<div class="sub">' + esc(s.name) + '</div>' +
+        '<div class="ttl">' + num(t) + ' معلم · ' + num(c) + ' باب</div>' +
+        '<div class="meta"><span class="pill">' + num(l) + ' حصة</span></div></a>';
     }).join('');
-    document.getElementById('footstats').textContent =
-      num(DATA.courses.length) + ' كورس · ' + num(totalL) + ' حصة · ' + num(totalV) + ' فيديو · ' + num(totalF) + ' ملف';
-    $app.innerHTML =
-      '<div class="hero"><h1>حصص ومراجعات</h1>' +
-      '<p>اختار الكورس، وبعدها الحصة. الفيديوهات من مصادرها الأصلية، والملفات تحت كل حصة.</p></div>' +
+    var totL = 0, totV = 0, totF = 0;
+    DATA.subjects.forEach(function (s) { s.teachers.forEach(function (t) { t.chapters.forEach(function (c) { c.lessons.forEach(function (l) {
+      totL++; totV += l.videos.length; totF += l.files.length; }); }); }); });
+    document.getElementById('footstats').textContent = num(DATA.subjects.length) + ' مادة · ' + num(totL) + ' حصة · ' + num(totV) + ' فيديو · ' + num(totF) + ' ملف';
+    $app.innerHTML = '<div class="hero"><h1>المواد</h1><p>اختار المادة، بعدها المعلم، بعدها الباب والحصة.</p></div>' +
       '<div class="grid">' + cards + '</div>';
   }
 
-  function viewCourse(ci) {
-    var c = DATA.courses[ci];
-    if (!c) return viewHome();
-    var k = counts(c);
-    var rows = c.lessons.map(function (l, li) {
-      return '<a class="row" href="#/c/' + ci + '/' + li + '/0">' +
-        '<span class="rownum">' + num(li + 1) + '</span>' +
-        '<span class="rowt">' + esc(l.title) + '</span>' +
-        '<span class="spacer"></span>' +
-        (l.videos.length ? '<span class="badge">' + num(l.videos.length) + ' فيديو</span>' : '') +
-        (l.files.length ? '<span class="badge">' + num(l.files.length) + ' ملف</span>' : '') +
-        '</a>';
+  function viewSubject(si) {
+    var s = DATA.subjects[si]; if (!s) return viewHome();
+    var rows = s.teachers.map(function (t, ti) {
+      var l = 0; t.chapters.forEach(function (c) { l += c.lessons.length; });
+      return '<a class="row" href="#/t/' + si + '/' + ti + '">' +
+        '<span class="rowt">' + esc(t.name) + '</span><span class="spacer"></span>' +
+        '<span class="badge">' + num(t.chapters.length) + ' باب · ' + num(l) + ' حصة</span></a>';
     }).join('');
-    $app.innerHTML =
-      '<div class="crumbs"><a href="#/">الرئيسية</a> · ' + esc(c.subject) + '</div>' +
-      '<div class="hero"><h1>' + esc(c.title) + '</h1>' +
-      '<p>' + esc(c.teacher) + ' · ' + esc(c.subject) + '</p></div>' +
-      '<div class="sechead"><h2>الحصص</h2><span class="chip">' + num(k.l) + ' حصة</span></div>' +
+    $app.innerHTML = '<div class="crumbs"><a href="#/">المواد</a></div>' +
+      '<div class="hero"><h1>' + esc(s.name) + '</h1><p>' + num(s.teachers.length) + ' معلم</p></div>' +
+      '<div class="sechead"><h2>المعلمون</h2></div><div class="list">' + rows + '</div>';
+  }
+
+  function viewTeacher(si, ti) {
+    var s = DATA.subjects[si]; if (!s) return viewHome();
+    var t = s.teachers[ti]; if (!t) return viewSubject(si);
+    var rows = t.chapters.map(function (c, ci) {
+      return '<a class="row" href="#/c/' + si + '/' + ti + '/' + ci + '">' +
+        '<span class="rownum">' + num(ci + 1) + '</span>' +
+        '<span class="rowt">' + esc(c.name) + '</span><span class="spacer"></span>' +
+        '<span class="badge">' + num(c.lessons.length) + ' حصة</span></a>';
+    }).join('');
+    $app.innerHTML = '<div class="crumbs"><a href="#/">المواد</a> · <a href="#/s/' + si + '">' + esc(s.name) + '</a></div>' +
+      '<div class="hero"><h1>' + esc(t.name) + '</h1><p>' + num(t.chapters.length) + ' باب</p></div>' +
+      '<div class="list">' + rows + '</div>';
+  }
+
+  function viewChapter(si, ti, ci) {
+    var s = DATA.subjects[si]; if (!s) return viewHome();
+    var t = s.teachers[ti]; if (!t) return viewSubject(si);
+    var c = t.chapters[ci]; if (!c) return viewTeacher(si, ti);
+    var rows = c.lessons.map(function (l, li) {
+      return '<a class="row" href="#/l/' + si + '/' + ti + '/' + ci + '/' + li + '/0">' +
+        '<span class="rownum">' + num(li + 1) + '</span>' +
+        '<span class="rowt">' + esc(l.title) + '</span><span class="spacer"></span>' +
+        (l.videos.length ? '<span class="badge">' + num(l.videos.length) + ' فيديو</span>' : '') +
+        (l.files.length ? '<span class="badge">' + num(l.files.length) + ' ملف</span>' : '') + '</a>';
+    }).join('');
+    $app.innerHTML = '<div class="crumbs"><a href="#/">المواد</a> · <a href="#/s/' + si + '">' + esc(s.name) + '</a> · <a href="#/t/' + si + '/' + ti + '">' + esc(t.name) + '</a></div>' +
+      '<div class="hero"><h1>' + esc(c.name) + '</h1><p>' + num(c.lessons.length) + ' حصة</p></div>' +
       '<div class="list">' + rows + '</div>';
   }
 
   function srcNote(kind) {
-    if (kind === 'yt') return 'يوتيوب — التحكم في الجودة متاح';
-    if (kind === 'vm') return 'مشغّل خارجي (vidmoly) — مش ممكن التحكم في جودته';
-    if (kind === 'gd') return 'جوجل درايف — مش ممكن التحكم في جودته';
-    return 'مصدر خارجي — مش ممكن التحكم في جودته';
+    if (kind === 'yt') return 'يوتيوب';
+    if (kind === 'vm') return 'مشغّل vidmoly';
+    if (kind === 'gd') return 'جوجل درايف';
+    return 'مصدر خارجي';
   }
 
-  function viewLesson(ci, li, pi) {
-    var c = DATA.courses[ci]; if (!c) return viewHome();
-    var l = c.lessons[li]; if (!l) return viewCourse(ci);
+  function viewLesson(si, ti, ci, li, pi) {
+    var s = DATA.subjects[si]; if (!s) return viewHome();
+    var t = s.teachers[ti]; if (!t) return viewSubject(si);
+    var c = t.chapters[ci]; if (!c) return viewTeacher(si, ti);
+    var l = c.lessons[li]; if (!l) return viewChapter(si, ti, ci);
     var part = l.videos[pi] || l.videos[0] || null;
-    var isYT = part && part.kind === 'yt';
 
     var chips = l.videos.map(function (v, i) {
       return '<button class="pchip' + (i === pi ? ' on' : '') + '" data-i="' + i + '">' +
@@ -124,7 +141,7 @@
       var ext = (f.mime || '').indexOf('pdf') > -1 ? 'PDF' : (f.mime || '').indexOf('image') > -1 ? 'IMG' : 'ملف';
       return '<a class="frow" href="' + esc(f.url) + '" target="_blank" rel="noopener">' +
         '<span class="fic">' + ext + '</span>' +
-        '<span><span class="fn">' + esc(f.name) + '</span><br><span class="fsub">' + mb(f.bytes) + ' · اضغط للتحميل</span></span>' +
+        '<span><span class="fn">' + esc(f.name) + '</span><br><span class="fsub">اضغط للتحميل أو العرض</span></span>' +
         '<span class="fdl">تحميل</span></a>';
     }).join('') : '<div class="empty">مفيش ملفات على الحصة دي.</div>';
 
@@ -132,25 +149,24 @@
       ? '<div class="player" id="pwrap"><div class="empty">بنجهّز المشغل…</div></div>'
       : '<div class="empty">الحصة دي ملهاش فيديو مرفوع.</div>';
 
-    var prev = li > 0 ? '<a href="#/c/' + ci + '/' + (li - 1) + '/0">الحصة السابقة</a>' : '<a class="off">الحصة السابقة</a>';
-    var next = li < c.lessons.length - 1 ? '<a href="#/c/' + ci + '/' + (li + 1) + '/0">الحصة التالية</a>' : '<a class="off">الحصة التالية</a>';
+    var prev = li > 0 ? '<a href="#/l/' + si + '/' + ti + '/' + ci + '/' + (li - 1) + '/0">الحصة السابقة</a>' : '<a class="off">الحصة السابقة</a>';
+    var next = li < c.lessons.length - 1 ? '<a href="#/l/' + si + '/' + ti + '/' + ci + '/' + (li + 1) + '/0">الحصة التالية</a>' : '<a class="off">الحصة التالية</a>';
 
     $app.innerHTML =
-      '<div class="crumbs"><a href="#/">الرئيسية</a> · <a href="#/c/' + ci + '">' + esc(c.title) + '</a></div>' +
+      '<div class="crumbs"><a href="#/">المواد</a> · <a href="#/s/' + si + '">' + esc(s.name) + '</a> · <a href="#/t/' + si + '/' + ti + '">' + esc(t.name) + '</a> · <a href="#/c/' + si + '/' + ti + '/' + ci + '">' + esc(c.name) + '</a></div>' +
       player +
       '<div class="qbar"><span class="lab">الجودة</span>' + qbtns +
       '<span class="dataest" id="dest">≈ ' + LEVELS[2].mb + ' ميجا / دقيقة</span></div>' +
-      '<div class="qnote" id="qnote">' + (part ? srcNote(part.kind) : '') +
-      ' · التقدير تقريبي (≈ ' + (LEVELS[2].mb * 60).toFixed(0) + ' ميجا للساعة على 300p)' + '</div>' +
+      '<div class="qnote" id="qnote">' + (part ? srcNote(part.kind) : '') + '</div>' +
       (chips ? '<div class="pchips">' + chips + '</div>' : '') +
       '<h1 class="ltitle">' + esc(l.title) + '</h1>' +
-      '<div class="lmeta">' + esc(c.teacher) + ' · ' + esc(c.subject) + ' · الحصة ' + num(li + 1) + ' من ' + num(c.lessons.length) + '</div>' +
+      '<div class="lmeta">' + esc(t.name) + ' · ' + esc(s.name) + ' · الحصة ' + num(li + 1) + ' من ' + num(c.lessons.length) + '</div>' +
       '<div class="sechead"><h2>الملفات</h2><span class="chip">' + num(l.files.length) + '</span></div>' +
       '<div class="flist">' + files + '</div>' +
       '<div class="nav">' + prev + next + '</div>';
 
     Array.prototype.forEach.call(document.querySelectorAll('.pchip'), function (b) {
-      b.onclick = function () { location.hash = '#/c/' + ci + '/' + li + '/' + b.getAttribute('data-i'); };
+      b.onclick = function () { location.hash = '#/l/' + si + '/' + ti + '/' + ci + '/' + li + '/' + b.getAttribute('data-i'); };
     });
     Array.prototype.forEach.call(document.querySelectorAll('.qbtn'), function (b) {
       b.onclick = function () {
@@ -168,10 +184,11 @@
 
   function embed(v) {
     if (v.kind === 'yt') {
-      return 'https://www.youtube.com/embed/' + encodeURIComponent(v.url.split('/embed/')[1] || '') +
+      return 'https://www.youtube.com/embed/' + encodeURIComponent(String(v.url).split('/embed/')[1] || v.url) +
         '?rel=0&modestbranding=1&playsinline=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
     }
     if (v.kind === 'vm') return String(v.url).replace(/vidmoly\.(me|to)\//i, 'vidmoly.biz/');
+    if (v.kind === 'gd') return 'https://drive.google.com/file/d/' + v.url + '/preview';
     return v.url;
   }
 
@@ -307,11 +324,11 @@
     var h = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
     window.scrollTo(0, 0);
     if (!h.length) return viewHome();
-    if (h[0] === 'c' && h[1] != null) {
-      var ci = +h[1];
-      if (h[2] != null) return viewLesson(ci, +h[2], h[3] != null ? +h[3] : 0);
-      return viewCourse(ci);
-    }
+    var k = h[0];
+    if (k === 's') return viewSubject(+h[1]);
+    if (k === 't') return viewTeacher(+h[1], +h[2]);
+    if (k === 'c') return viewChapter(+h[1], +h[2], +h[3]);
+    if (k === 'l') return viewLesson(+h[1], +h[2], +h[3], +h[4], h[5] != null ? +h[5] : 0);
     return viewHome();
   }
 
