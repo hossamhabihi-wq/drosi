@@ -1,0 +1,1271 @@
+{
+ "title": "دروسي",
+ "subtitle": "الصف الثالث الثانوي",
+ "courses": [
+  {
+   "subject": "أحياء",
+   "teacher": "د. أحمد الجوهري",
+   "title": "كورس فصل المعادن + الورشة",
+   "platform_title": "كورس فصل المعادن + الورشة 💎",
+   "lessons": [
+    {
+     "title": "مقدمة في علم المعادن💎📖",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-k8oxu309aix9.html",
+       "label": "شرح المحاضرة الاولى"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-nl97tglsa9zf.html",
+       "label": "حل الأسئلة المقالية"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-oodnaeykh3fg.html",
+       "label": "مذاكرة المحاضرة الاولى"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-u7lekhz6sns0.html",
+       "label": "حل ك الامتحان"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-cfycq3r99506.html",
+       "label": "حل ك الجوهري"
+      }
+     ],
+     "files": [
+      {
+       "name": "ملف السبورة- المحاضرة الأولى",
+       "url": "https://files.coursatk.online/documents/content/3a1303da41dbb808d786d0000fedf21551be3752bd11.pdf",
+       "mime": "application/pdf",
+       "bytes": 4766872
+      },
+      {
+       "name": "فايل اجابات مقالى الكتيب-مقدمة في علم المعادن💎📖",
+       "url": "https://files.coursatk.online/documents/content/0b1396689dbdbf723c2ca691137df81e635423e2d05d.pdf",
+       "mime": "application/pdf",
+       "bytes": 342173
+      },
+      {
+       "name": "فايل اجابات الخرايط الذهنية للكتيب-مقدمة في علم المعادن💎🧠",
+       "url": "https://files.coursatk.online/documents/content/76ad53bc45c44b04cf2761aa96fe7d3aa3758d526796.pdf",
+       "mime": "application/pdf",
+       "bytes": 7933135
+      },
+      {
+       "name": "فايل اجابات اختيارى-كتاب الجوهرى-مقدمة فى علم المعادن💎📕",
+       "url": "https://files.coursatk.online/documents/content/a12cbb5286f3dddb82553f52602d197b4fa792114521.pdf",
+       "mime": "application/pdf",
+       "bytes": 410851
+      }
+     ]
+    },
+    {
+     "title": "2️⃣المحاضرة الثانية: البلورات 🔷",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-ad4vwu7ez5ct.html",
+       "label": "شرح المحاضرة الثانية"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-bhnzvnkuqj1z.html",
+       "label": "حل الأسئلة المقالية"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-89n5flounl4j.html",
+       "label": "مذاكرة المحاضرة"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-h78lesjc3pnh.html",
+       "label": "حل ك الامتحان"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-ojnjbgei7uac.html",
+       "label": "حل ك الجوهري"
+      }
+     ],
+     "files": [
+      {
+       "name": "ملف السبورة - المحاضرة الثانية",
+       "url": "https://files.coursatk.online/documents/content/f3ad878a39a3ca819d6a843035ac7f15000a44f2ed96.pdf",
+       "mime": "application/pdf",
+       "bytes": 4568753
+      },
+      {
+       "name": "فايل اجابات اختيارى-كتاب الجوهرى-البلورات💎📕",
+       "url": "https://files.coursatk.online/documents/content/73918df9cb32ae95191701664b6a3a7718fa5f335508.pdf",
+       "mime": "application/pdf",
+       "bytes": 471175
+      },
+      {
+       "name": "فايل اجابات الخرايط الذهنية للكتيب-البلورات💎🧠",
+       "url": "https://files.coursatk.online/documents/content/2a5c02f7eee435d26e31018385d2e66a4c207b9ea3db.pdf",
+       "mime": "application/pdf",
+       "bytes": 3890034
+      },
+      {
+       "name": "فايل اجابات مقالى الكتيب-البلورات💎📖",
+       "url": "https://files.coursatk.online/documents/content/ba54aab81743457d719b94e2d4443ceba5d8cd3edb08.pdf",
+       "mime": "application/pdf",
+       "bytes": 405093
+      }
+     ]
+    },
+    {
+     "title": "3️⃣المحاضرة الثالثة: الخصائص البصرية 💎🌍",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-3ky2u2kqxjj6.html",
+       "label": "شرح المحاضرة الثالثة"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-pxvqfhpgqfzg.html",
+       "label": "حل الأسئلة المقالية - المحاضرة الثالثة"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-blhxlmt856pp.html",
+       "label": "مذاكرة المحاضرة الثالثة"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-lsr9tkx28jme.html",
+       "label": "حل ك الامتحان - المحاضرة الثالثة"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-smo32sxhuo4j.html",
+       "label": "حل ك الجوهري - المحاضرة الثالثة"
+      }
+     ],
+     "files": [
+      {
+       "name": "فايل اجابات اختيارى ومقالي-كتاب الجوهرى-الخصائص البصرية💎📕",
+       "url": "https://files.coursatk.online/documents/content/d3eee818e659578ac91799868d00ce535cb509b063c1.pdf",
+       "mime": "application/pdf",
+       "bytes": 423233
+      },
+      {
+       "name": "فايل اجابات الخرايط الذهنية للكتيب-الخصائص البصرية💎🧠",
+       "url": "https://files.coursatk.online/documents/content/52cb6ea2323dc914cd08a881cc6e9cfd50c0686d315a.pdf",
+       "mime": "application/pdf",
+       "bytes": 209905
+      },
+      {
+       "name": "ملف السبورة- المحاضرة الثالثة",
+       "url": "https://files.coursatk.online/documents/content/3f8aa1a84ab71d5fae45d5c2e477761eebced64b8de3.pdf",
+       "mime": "application/pdf",
+       "bytes": 4283827
+      },
+      {
+       "name": "فايل اجابات مقالى الكتيب-الخصائص البصرية💎📖",
+       "url": "https://files.coursatk.online/documents/content/fe97318d15e64722ee1cf7a9e631c78ea3d2a73ae031.pdf",
+       "mime": "application/pdf",
+       "bytes": 355538
+      }
+     ]
+    },
+    {
+     "title": "4️⃣المحاضرة الرابعة: الخصائص التماسكية 💎🌍",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-g503kldz211i.html",
+       "label": "شرح المحاضرة الرابعة"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-5rbetn3d3qeu.html",
+       "label": "حل الأسئلة المقالية - المحاضرة الرابعة"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-18asnhq6cn4t.html",
+       "label": "مذاكرة المحاضرة الرابعة"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-hue0kitairhx.html",
+       "label": "حل ك الامتحان - المحاضرة الرابعة"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-o3y1iwm0iup8.html",
+       "label": "حل ك الجوهري - المحاضرة الرابعة"
+      }
+     ],
+     "files": [
+      {
+       "name": "فايل اجابات الخرايط الذهنية للكتيب-الخصائص التماسكية💎🧠",
+       "url": "https://files.coursatk.online/documents/content/70894cdf89e5788320c472f0adf1cf8d73266f9e0b33.pdf",
+       "mime": "application/pdf",
+       "bytes": 3717566
+      },
+      {
+       "name": "فايل اجابات اختيارى ومقالي-كتاب الجوهرى-الخصائص التماسكية💎📕",
+       "url": "https://files.coursatk.online/documents/content/b72bc3df79f91e02a5fae6272d79ea9a290559b2b43e.pdf",
+       "mime": "application/pdf",
+       "bytes": 408681
+      },
+      {
+       "name": "فايل اجابات مقالى الكتيب-الخصائص التماسكية💎📖",
+       "url": "https://files.coursatk.online/documents/content/2b501cbcc7cca3666195cd47ce37e86e222c062310cb.pdf",
+       "mime": "application/pdf",
+       "bytes": 638339
+      },
+      {
+       "name": "ملف السبورة - المحاضرة الرابعة",
+       "url": "https://files.coursatk.online/documents/content/8104e2d57a581b89221242359ab9da4b592463a4b1fc.pdf",
+       "mime": "application/pdf",
+       "bytes": 4265407
+      }
+     ]
+    },
+    {
+     "title": "ورشة فصل المعادن 💎",
+     "videos": [],
+     "files": [
+      {
+       "name": "ملف السبورة - ورشة المعادن",
+       "url": "https://files.coursatk.online/documents/content/b8fe7adf3e2dbed585b4e3076d08e8a924c4e20ca0be.pdf",
+       "mime": "application/pdf",
+       "bytes": 1909716
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "كيمياء",
+   "teacher": "أ/خالد صقر",
+   "title": "كورس شهر خامس",
+   "platform_title": "الشهر الخامس",
+   "lessons": [
+    {
+     "title": "الاسبوع الاول - الشهر الخامس",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-7vkve8s12d1m.html",
+       "label": "المحاضرة الخامسة - الباب الثالث - الجزء الأول"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-0knnx5jlg1mu.html",
+       "label": "المحاضرة الخامسة - الباب الثالث - الجزء الثاني"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-ifsgii17exl4.html",
+       "label": "حل اختبر نفسك - المحاضرة الخامسة - الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-gkeqfbzuzzfj.html",
+       "label": "حل واجب المحاضرة الخامسة - الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-29vexckakz1u.html",
+       "label": "ملخص المحاضرة الخامسة - الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-lvlk9kx2po5t.html",
+       "label": "حل كويز المحاضرة الخامسة - الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-zyrkk9jrk9v2.html",
+       "label": "حل كتاب مندليف المحاضرة الخامسة - الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-erh1yvaxs9dp.html",
+       "label": "حل كتاب الامتحان المحاضرة الخامسة - الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-2ngkjm977led.html",
+       "label": "حل كتاب الطيب المحاضرة الخامسة - الباب الثالث"
+      }
+     ],
+     "files": [
+      {
+       "name": "حل اختبر نفسك - المحاضرة الخامسة",
+       "url": "https://files.coursatk.online/documents/content/571e74a578440a942c370fc8c9d7d4e38a6e2e980bb4.pdf",
+       "mime": "application/pdf",
+       "bytes": 745938
+      },
+      {
+       "name": "المحاضرة الخامسة - الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/9e08463ff50dd6d895088d2ecacaa52b9969bd6b5103.pdf",
+       "mime": "application/pdf",
+       "bytes": 6151813
+      },
+      {
+       "name": "حل كتاب مندليف المحاضرة الخامسه-الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/9dbd6afe897a3ecab0eb29795f6b6ee20707a5a9fbab.pdf",
+       "mime": "application/pdf",
+       "bytes": 16159877
+      },
+      {
+       "name": "حل واجب المحاضرة الخامسة - الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/bc52a55341fec5c314f5460d2926a5df36b301d7bb83.pdf",
+       "mime": "application/pdf",
+       "bytes": 3873099
+      },
+      {
+       "name": "حل كويز المحاضرة الخامسه-الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/88bbae9ee76f28a26798e2547f0fba2879d4544a050b.pdf",
+       "mime": "application/pdf",
+       "bytes": 2182454
+      },
+      {
+       "name": "حل كتاب الامتحان المحاضرة الخامسه-الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/616ba85afbc1404ba25f227a1e2893d11fff76c20cea.pdf",
+       "mime": "application/pdf",
+       "bytes": 8224916
+      },
+      {
+       "name": "ملخص المحاضرة الخامسه-الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/d609391e53c65c0ba9571d3e4853bca327bd5828b8e2.pdf",
+       "mime": "application/pdf",
+       "bytes": 1203459
+      },
+      {
+       "name": "حل اختبر نفسك - المحاضرة الخامسة",
+       "url": "https://files.coursatk.online/documents/content/571e74a578440a942c370fc8c9d7d4e38a6e2e980bb4.pdf",
+       "mime": "application/pdf",
+       "bytes": 745938
+      }
+     ]
+    },
+    {
+     "title": "ورشة الباب الثالث",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-ad0pgnrje4k8.html",
+       "label": "حل ورشه الباب الثالث -الجزء الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-008g449bj0oz.html",
+       "label": "حل كتاب المدرسه على الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-h96bx8gtq1hs.html",
+       "label": "حل تدريبات ازهر على الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-0m65l3srm4zn.html",
+       "label": "شرح ورشه الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-wmtgsxyges6k.html",
+       "label": "حل ورشه الباب الثالث -الجزء الأول"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-4tx7p246vl31.html",
+       "label": "حل ورشه الباب الثالث -الجزء الثاني"
+      }
+     ],
+     "files": [
+      {
+       "name": "حل ورشه الباب الثالث -الجزء الأول",
+       "url": "https://files.coursatk.online/documents/content/e5ad9d7971da7583c497e847f60d157514ee5bbc4c66.pdf",
+       "mime": "application/pdf",
+       "bytes": 7564016
+      },
+      {
+       "name": "شرح ورشه الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/479278be9bd054c59b39a8e84435101f6b2d84c73e44.pdf",
+       "mime": "application/pdf",
+       "bytes": 3067646
+      },
+      {
+       "name": "حل ورشه الباب الثالث -الجزء الثاني",
+       "url": "https://files.coursatk.online/documents/content/e3d5309af273037b4bdcba959fda72c40ae01a97293d.pdf",
+       "mime": "application/pdf",
+       "bytes": 9988410
+      },
+      {
+       "name": "حل ورشه الباب الثالث -الجزء الثالث",
+       "url": "https://files.coursatk.online/documents/content/06e5c2d8dfc27a2a9db359c6993bdaa9f19b0a2593cd.pdf",
+       "mime": "application/pdf",
+       "bytes": 10495186
+      },
+      {
+       "name": "حل كتاب المدرسه على الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/506dfba055db2efe6cc6cbf803abb4779b529965ccb6.pdf",
+       "mime": "application/pdf",
+       "bytes": 5181824
+      },
+      {
+       "name": "حل تدريبات ازهر على الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/4087bea3d76e17904b3350e64a52b04db3b350c53495.pdf",
+       "mime": "application/pdf",
+       "bytes": 4814362
+      }
+     ]
+    },
+    {
+     "title": "المحاضرة الاولى - الباب الرابع",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-n7c957jpp0nz.html",
+       "label": "المحاضرة الاولى -الباب الرابع - الجزء الأول"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-0afln32h9v7h.html",
+       "label": "المحاضرة الاولى -الباب الرابع - الجزء الثاني"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-bx4oouha2iaz.html",
+       "label": "ملخص المحاضرة الاولى -الباب الرابع"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-m2mvyj1ie3og.html",
+       "label": "حل واجب المحاضرة الاولى -الباب الرابع"
+      }
+     ],
+     "files": [
+      {
+       "name": "حل كويز المحاضرة الاولى -الباب الرابع",
+       "url": "https://files.coursatk.online/documents/content/de8cc83ce9b8b8c0c73023b7b301bdeaec55196d4e99.pdf",
+       "mime": "application/pdf",
+       "bytes": 1409464
+      },
+      {
+       "name": "حل كتاب مندليف المحاضرة الاولى -الباب الرابع",
+       "url": "https://files.coursatk.online/documents/content/3e055a880b7714b6d9eee97826bf5075a79f7d4f70f6.pdf",
+       "mime": "application/pdf",
+       "bytes": 7226218
+      },
+      {
+       "name": "حل كتاب الامتحان المحاضرة الاولى -الباب الرابع",
+       "url": "https://files.coursatk.online/documents/content/709c8a4b27ae79c0046373abadbd048486ae642e7021.pdf",
+       "mime": "application/pdf",
+       "bytes": 5459515
+      },
+      {
+       "name": "المحاضرة الاولى - الباب الرابع",
+       "url": "https://files.coursatk.online/documents/content/189ee1729f0e387902e95c6f0250e8dca307df34286b.pdf",
+       "mime": "application/pdf",
+       "bytes": 4845741
+      },
+      {
+       "name": "حل واجب المحاضرة الاولى -الباب الرابع",
+       "url": "https://files.coursatk.online/documents/content/cab63c646b84ce00de00f66aa3b82245ea7bebf188df.pdf",
+       "mime": "application/pdf",
+       "bytes": 2082182
+      },
+      {
+       "name": "ملخص المحاضرة الاولى -الباب الرابع",
+       "url": "https://files.coursatk.online/documents/content/0d2f3d7c676a71d871630210e3b43d837890709c736d.pdf",
+       "mime": "application/pdf",
+       "bytes": 1127779
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "كيمياء",
+   "teacher": "أ/خالد صقر",
+   "title": "كورس شهر رابع",
+   "platform_title": "الشهر الرابع",
+   "lessons": [
+    {
+     "title": "المحاضرة الاولي - الباب التالت",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-9gvbext3ce5c.html",
+       "label": "المحاضرة الاولى -الباب الثالث-الجزء الاول"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-j0vt1tm40g9z.html",
+       "label": "المحاضرة الاولى -الباب الثالث-الجزء الثانى"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-ciavu2jnez7i.html",
+       "label": "ملخص المحاضرة الاولى -الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-hcodklebnx8u.html",
+       "label": "المحاضرة الاولى -الباب الثالث سنتر"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-5pd8zzvrz84q.html",
+       "label": "حل واجب المحاضرة الاولى -الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-o7d81w5w0aux.html",
+       "label": "حل كويز المحاضرة الاولى -الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-3mt4ih4enjeg.html",
+       "label": "حل كتاب الطيب المحاضرة الاولى -الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-3eyrjf9k9wma.html",
+       "label": "حل كتاب الامتحان المحاضرة الاولى -الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-12ffo4tur3zy.html",
+       "label": "حل كتاب مندليف المحاضرة الاولى -الباب الثالث"
+      }
+     ],
+     "files": [
+      {
+       "name": "حل كويز المحاضرة الاولى -الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/344a07e4ecd4c5ac146d7a56ee1d2580df7618a32137.pdf",
+       "mime": "application/pdf",
+       "bytes": 1706415
+      },
+      {
+       "name": "حل كتاب مندليف المحاضرة الاولى -الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/07f37ae194eb744ba9c9f4f9fcec86edbe9fa98df3bc.pdf",
+       "mime": "application/pdf",
+       "bytes": 5940075
+      },
+      {
+       "name": "حل كتاب الامتحان المحاضرة الاولى -الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/6a212465cd399f98f11406912898f619bc6d4c99285d.pdf",
+       "mime": "application/pdf",
+       "bytes": 4543553
+      },
+      {
+       "name": "حل كتاب الطيب المحاضرة الاولى -الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/6320a1c2353eb6e5db3d385cdb37903d3cfed1a3f6c9.pdf",
+       "mime": "application/pdf",
+       "bytes": 6871692
+      },
+      {
+       "name": "المحاضرة الاولى -الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/6a4fcf9f25ce6d949ddd8d713335b0d38fd34589abe2.pdf",
+       "mime": "application/pdf",
+       "bytes": 6943952
+      },
+      {
+       "name": "حل واجب المحاضرة الاولى الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/06b3174eb2f0608dd4638642835ae41525e6c6d7739a.pdf",
+       "mime": "application/pdf",
+       "bytes": 8534087
+      },
+      {
+       "name": "ملخص المحاضرة الاولى الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/53b34f0b7e5adf860d3450ac7aa8d91f9e342b357b04.pdf",
+       "mime": "application/pdf",
+       "bytes": 1577833
+      }
+     ]
+    },
+    {
+     "title": "المحاضرة الثانية - الباب الثالث",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-xl5r12ypwcnm.html",
+       "label": "المحاضرة الثانية -الباب الثالث -الجزء الثاني"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-xbyukzdl128w.html",
+       "label": "المحاضرة الثانية  الباب الثالث سنتر"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-xug9p84th234.html",
+       "label": "ملخص المحاضرة الثانية -الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-khgsfxuiiclp.html",
+       "label": "حل واجب المحاضرة الثانية -الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-7ncgt3bgslwf.html",
+       "label": "حل كويز المحاضرة الثانية  الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-tuciifojer37.html",
+       "label": "حل كتاب الامتحان المحاضرة الثانية  الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-96rc9hk83yvw.html",
+       "label": "حل كتاب مندليف المحاضرة الثانية  الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-dlbs0dhcy1uc.html",
+       "label": "حل كتاب الطيب المحاضرة الثانية  الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-objilgmota1x.html",
+       "label": "المحاضرة الثانية -الباب الثالث -الجزء الأول"
+      }
+     ],
+     "files": [
+      {
+       "name": "ملخص المحاضرة الثانية-الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/dd3bc0b7ea5603c8ad19a6e20a57f45c2becf3490385.pdf",
+       "mime": "application/pdf",
+       "bytes": 1245120
+      },
+      {
+       "name": "حل كتاب مندليف المحاضرة الثانية الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/ee28029541acab5c01501e30a6f8251f119c36a07e27.pdf",
+       "mime": "application/pdf",
+       "bytes": 17920174
+      },
+      {
+       "name": "حل كويز المحاضرة الثانية الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/5543b5358a140f201703eaff6e47adea58fd4f9ec2a0.pdf",
+       "mime": "application/pdf",
+       "bytes": 4791377
+      },
+      {
+       "name": "حل كتاب الامتحان المحاضرة الثانية الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/d562dea391d4a41244c189c39f59ff629bdc979e07b9.pdf",
+       "mime": "application/pdf",
+       "bytes": 6982906
+      },
+      {
+       "name": "حل كتاب الطيب المحاضرة الثانية الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/a2762748bddb009a0ba57abbe93b45d425bbfbb380fd.pdf",
+       "mime": "application/pdf",
+       "bytes": 9471247
+      },
+      {
+       "name": "حل واجب المحاضرة الثانية الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/3bb98c4f157d093fc9da8ddc6013b15600c6ef856e2a.pdf",
+       "mime": "application/pdf",
+       "bytes": 9391033
+      },
+      {
+       "name": "المحاضرة الثانية-الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/1520049390bb2cf14489d019130cfa4d7494f85133d7.pdf",
+       "mime": "application/pdf",
+       "bytes": 5640218
+      }
+     ]
+    },
+    {
+     "title": "المحاضرة الثالثة - الباب الثالث",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-2j92p1hz48v9.html",
+       "label": "حل كويز المحاضرة الثالثة الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-w7u7p1uh6dfu.html",
+       "label": "حل كتاب مندليف المحاضرة الثالثة الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-zf7swq0vejhb.html",
+       "label": "حل كتاب الامتحان المحاضرة الثالثة الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-x915dwzzv2wy.html",
+       "label": "حل كتاب الطيب المحاضرة الثالثة الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-x42sxzp2bb8f.html",
+       "label": "حل واجب المحاضرة الثالثة الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-5pfldhnpkmmg.html",
+       "label": "المحاضرة الثالثة الباب الثالث الجزء الأول"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-pc9n1657dsq6.html",
+       "label": "المحاضرة الثالثة الباب الثالث الجزء الثاني"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-qyftmc67274d.html",
+       "label": "ملخص المحاضرة الثالثة الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-z99funksdvj2.html",
+       "label": "المحاضرة الثالثة  الباب الثالث سنتر"
+      }
+     ],
+     "files": [
+      {
+       "name": "حل كتاب الطيب المحاضرة الثالثة-الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/f8c21512e19de904f7158a85f5fb336be27bea45097d.pdf",
+       "mime": "application/pdf",
+       "bytes": 10866020
+      },
+      {
+       "name": "حل كتاب مندليف المحاضرة الثالثة الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/78f095c0214c589d9661a28e1c50700ba53a3dd8f53a.pdf",
+       "mime": "application/pdf",
+       "bytes": 11229519
+      },
+      {
+       "name": "حل كويز المحاضرة الثالثة الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/98f37f0e26ce2986c0531cec7da8fca4656f2f7d6471.pdf",
+       "mime": "application/pdf",
+       "bytes": 1509492
+      },
+      {
+       "name": "حل كتاب الامتحان المحاضرة الثالثة الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/3823c1c7947f50f4236269de202974892714b71cc123.pdf",
+       "mime": "application/pdf",
+       "bytes": 9561921
+      },
+      {
+       "name": "حل واجب المحاضرة الثالثة الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/b4126f493cfad8ee48035d9f34c6834131b72dcb724d.pdf",
+       "mime": "application/pdf",
+       "bytes": 9908892
+      },
+      {
+       "name": "ملخص المحاضرة الثالثة الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/841b58840ddf80d713281201e392d7c461bb9cdd9345.pdf",
+       "mime": "application/pdf",
+       "bytes": 1081218
+      },
+      {
+       "name": "المحاضرة الثالثة-الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/91a946ef39971c394495c7cbd911afa35420b5505331.pdf",
+       "mime": "application/pdf",
+       "bytes": 7342441
+      }
+     ]
+    },
+    {
+     "title": "المحاضرة الرابعة - الباب الثالث",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-rh4msjfw6s0m.html",
+       "label": "المحاضرة الرابعه-الباب الثالث -الجزء الأول"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-c48qnrsu0ch0.html",
+       "label": "المحاضرة الرابعه-الباب الثالث -الجزء الثاني"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-cvq4j3aa3h0u.html",
+       "label": "ملخص المحاضرة الرابعه -الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-y3z0dge1dn09.html",
+       "label": "المحاضرة الرابعه-الباب الثالث سنتر"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-e5a8m1r6k2mk.html",
+       "label": "حل كويز المحاضرة الرابعه-الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-l3ngqgyjz0s0.html",
+       "label": "حل كتاب مندليف المحاضرة الرابعه-الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-1us3ncc90zfi.html",
+       "label": "حل كتاب الامتحان المحاضرة الرابعه-الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-r99mbq0icbe0.html",
+       "label": "حل كتاب الطيب المحاضرة الرابعه-الباب الثالث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-iegf108ush7m.html",
+       "label": "حل واجب المحاضرة الرابعه-الباب الثالث"
+      }
+     ],
+     "files": [
+      {
+       "name": "ملخص المحاضرة الرابعه الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/aeab85cb910cbfd1ecdf13ab5f5121392f81e179e5a3.pdf",
+       "mime": "application/pdf",
+       "bytes": 1115988
+      },
+      {
+       "name": "المحاضرة الرابعه-الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/4b36698e6c66d63ff248acbd1d45db09583a1f02c0ae.pdf",
+       "mime": "application/pdf",
+       "bytes": 11117890
+      },
+      {
+       "name": "حل كويز المحاضرة الرابعه الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/4bbd37c55fdcd49c153a67fa51e4122e1e8be9136088.pdf",
+       "mime": "application/pdf",
+       "bytes": 1752503
+      },
+      {
+       "name": "حل واجب المحاضرة الرابعه الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/2892821205561e20f6b1cb0c1d3bd9796c900e561430.pdf",
+       "mime": "application/pdf",
+       "bytes": 2382078
+      },
+      {
+       "name": "حل كتاب الطيب المحاضرة الرابعه الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/3f9651fc0323ca7c6bd079ac3032f6587656f598e47c.pdf",
+       "mime": "application/pdf",
+       "bytes": 9860575
+      },
+      {
+       "name": "حل كتاب الامتحان المحاضرة الرابعه الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/3481518cc2b59be41930b1172f6c6e68039030b130d6.pdf",
+       "mime": "application/pdf",
+       "bytes": 3733611
+      },
+      {
+       "name": "حل كتاب مندليف المحاضرة الرابعه الباب الثالث",
+       "url": "https://files.coursatk.online/documents/content/807f09d0f328873b8f2b4e41a463953354857c686ec9.pdf",
+       "mime": "application/pdf",
+       "bytes": 5678393
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "فيزياء",
+   "teacher": "د.كيرلس",
+   "title": "كورس شهر رابع",
+   "platform_title": "الشهر الرابع",
+   "lessons": [
+    {
+     "title": "المحاضرة ( 17 ) : عزم الإزدواج & عزم ثنائى القطب",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-0o5kito73t0w.html",
+       "label": "مقدمة مقدار و أتجاه ( عزم الإزدواج )"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-74ee2ciwlu65.html",
+       "label": "شرح ( عزم ثنائى القطب )"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-cpi7f5hm0bv3.html",
+       "label": "شرح وحل فكرة ( 2 ) & ( 3 )"
+      },
+      {
+       "kind": "yt",
+       "url": "https://www.youtube.com/embed/_ql6u_nXjl0",
+       "label": "حل كتاب الدكتور"
+      },
+      {
+       "kind": "yt",
+       "url": "https://www.youtube.com/embed/yY1e_qyEug8",
+       "label": "حل كتاب الأمتحان"
+      }
+     ],
+     "files": [
+      {
+       "name": "حل بنك الأسئلة كتاب الدكتور",
+       "url": "https://drive.google.com/open?id=1tRcqKH9WYZUrKDT0A8sm0qR47uDT7ZSX&usp=drive_copy",
+       "mime": "application/pdf",
+       "bytes": 87810
+      },
+      {
+       "name": "شرح العزم كاملا",
+       "url": "https://drive.google.com/open?id=1ZUlIb_kWAOXGlT9ZdZ47FNttBbTSzJwJ&usp=drive_copy",
+       "mime": "application/pdf",
+       "bytes": 87796
+      }
+     ]
+    },
+    {
+     "title": "المحاضرة (18) الجلفانوميتر",
+     "videos": [
+      {
+       "kind": "yt",
+       "url": "https://www.youtube.com/embed/BCUXoTWE9jk",
+       "label": "حل بنك الاسئلة الجلفانومتر"
+      },
+      {
+       "kind": "yt",
+       "url": "https://www.youtube.com/embed/GU0wZDnlnAs",
+       "label": "حل كتاب الامتحان الجلفانومتر"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-me3y0gofde41.html",
+       "label": "شرح الجلفانومتر نظري"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-nqkwl5lugdow.html",
+       "label": "باقي افكار الجلفانومتر"
+      }
+     ],
+     "files": [
+      {
+       "name": "سبورة الشرح",
+       "url": "https://files.coursatk.online/documents/content/65fe8362941e0eedd43407ada1c2585de3197cebe631.pdf",
+       "mime": "application/pdf",
+       "bytes": 10462093
+      }
+     ]
+    },
+    {
+     "title": "المحاضرة (19): الاميتر",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-istb1eu2tyhx.html",
+       "label": "الاميتر ( شرح : التركيب & القوانين & فكرة 1والحل عليها )"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-69y35j5zmcv2.html",
+       "label": "حل على القواني & شرح وحل فكرة (2 &3 )"
+      },
+      {
+       "kind": "yt",
+       "url": "https://www.youtube.com/embed/jK-iGKayFbM",
+       "label": "بنك اسئلة كتاب الدكتور (الاميتر)"
+      },
+      {
+       "kind": "yt",
+       "url": "https://www.youtube.com/embed/giFbRJNNfAI",
+       "label": "حل كتاب الامتحان اميتر"
+      }
+     ],
+     "files": [
+      {
+       "name": "سبورة الشرح",
+       "url": "https://files.coursatk.online/documents/content/d99618f2a166847e9bfb6c6f9fd68fe445bd279498ed.pdf",
+       "mime": "application/pdf",
+       "bytes": 12451404
+      },
+      {
+       "name": "بنك الاميتر",
+       "url": "https://files.coursatk.online/documents/content/e66d62382e59c6f4ca08ea9ef91ef5ba44bf854ef8e7.pdf",
+       "mime": "application/pdf",
+       "bytes": 38402947
+      }
+     ]
+    },
+    {
+     "title": "المحاضرة (20): الفولتميتر",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-r3v4kc4gx8tp.html",
+       "label": "شرح الفولتمتر (تركيب & قوانين)"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-lcqa4svsvo7v.html",
+       "label": "تابع باقي افكار الفولتميتر"
+      },
+      {
+       "kind": "yt",
+       "url": "https://www.youtube.com/embed/iVaqKllEsTI",
+       "label": "حل بنك اسئلة كتاب الدكتور"
+      },
+      {
+       "kind": "yt",
+       "url": "https://www.youtube.com/embed/kpfz1YqQknA",
+       "label": "حل كتاب الأمتحان ( الفولتميتر )"
+      }
+     ],
+     "files": [
+      {
+       "name": "حل كتاب الدكتور ( الفولتميتر )",
+       "url": "https://files.coursatk.online/documents/content/f7ef922c9c8569f836b6bd2b198d866884e30cde8ec4.pdf",
+       "mime": "application/pdf",
+       "bytes": 22992173
+      },
+      {
+       "name": "شرح الفولتميتر",
+       "url": "https://files.coursatk.online/documents/content/7221924718996327402ba97653e40e5446b1205c6ae4.pdf",
+       "mime": "application/pdf",
+       "bytes": 7715686
+      }
+     ]
+    },
+    {
+     "title": "المحاضرة (21): الأوميتر",
+     "videos": [],
+     "files": [
+      {
+       "name": "شرح الاوميتر",
+       "url": "https://files.coursatk.online/documents/content/65aad99d730e177cd65ed4684e67f548f12cdec0ea5e.pdf",
+       "mime": "application/pdf",
+       "bytes": 15353405
+      }
+     ]
+    },
+    {
+     "title": "(معسكر نصف الكهربية) اليوم الأول: الفصل الأول كاملاً",
+     "videos": [],
+     "files": [
+      {
+       "name": "حل كتاب المعسكر فصل اول درس تالت",
+       "url": "https://files.coursatk.online/documents/content/6cdd8036edc0c1eb456a159c47529ee8f89159713f35.pdf",
+       "mime": "application/pdf",
+       "bytes": 21476367
+      },
+      {
+       "name": "حل كتاب المعسكر فصل اول درس اول",
+       "url": "https://files.coursatk.online/documents/content/49b3f680c7aff8378e937c0e25f792dce25b664491f9.pdf",
+       "mime": "application/pdf",
+       "bytes": 18783152
+      },
+      {
+       "name": "حل كتاب المعسكر فصل اول درس رابع",
+       "url": "https://files.coursatk.online/documents/content/b46eec0243c8a7dad664f9532cb9ba006ff61f02be02.pdf",
+       "mime": "application/pdf",
+       "bytes": 29322544
+      },
+      {
+       "name": "حل كتاب المعسكر فصل اول درس تاني",
+       "url": "https://files.coursatk.online/documents/content/cc3f05ce3b3389251169bd41d2fecb0b191fcc7cd6c8.pdf",
+       "mime": "application/pdf",
+       "bytes": 19712455
+      },
+      {
+       "name": "شرح وحل افكار فصل اول كامل",
+       "url": "https://files.coursatk.online/documents/content/7441658846d1faaec948911c5376cefd63b681e99a0d.pdf",
+       "mime": "application/pdf",
+       "bytes": 64498656
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "اللغة العربية",
+   "teacher": "أ.محمد صلاح",
+   "title": "مراجعة 4X1",
+   "platform_title": "مراجعة 4X1",
+   "lessons": [
+    {
+     "title": "مهمة الأسبوع الأول",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-zfieq656n78i.html",
+       "label": "مقدمة الـأسبوع الـأول| مراجعة أربعة واحد | محمد صلاح 3ث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-n5cm4jh9y8ee.html",
+       "label": "مراجعة أربعة واحد | النحو: الوحدة الثالثة | محمد صلاح 3ث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-appx1b9qeawi.html",
+       "label": "مراجعة أربعة واحد | الأدب: المدرسة الكلاسيكية | محمد صلاح 3ث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-9ibmvg5s6g8l.html",
+       "label": "الأدب | المدرسة الكلاسيكية (بشكل مختلف) | مراجعة 4.1 – اليوم الأول | محمد صلاح 3ث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-s8t3slyz4l8t.html",
+       "label": "مراجعة أربعة واحد | البلاغة: التشبيه والاستعارة | محمد صلاح 3ث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-0fnrhaf3znzy.html",
+       "label": "مراجعة أربعة واحد | التعبير: أنماط التفصيلات | محمد صلاح 3ث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-fvngsike2ean.html",
+       "label": "تدريبات النحو مراجعة أربعة واحد - الـأسبوع الـأول - محمد صلاح 3ث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-bd5tmvr1j54f.html",
+       "label": "تدريبات الأدب مراجعة أربعة واحد - الـأسبوع الـأول - محمد صلاح 3ث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-5ayf6pfbojvn.html",
+       "label": "تدريبات (النصوص,البلاغة,القراءة ,التعبير )مراجعة أربعة واحد - الـأسبوع الـأول - محمد صلاح 3ث"
+      }
+     ],
+     "files": [
+      {
+       "name": "جدول الأسبوع الأول | مراجعة أربعة واحد | محمد صلاح 3ث",
+       "url": "https://files.coursatk.online/documents/content/6889a692b7a389ca5b71c8ef6b6a4602eb7e873020c8.pdf",
+       "mime": "application/pdf",
+       "bytes": 1197471
+      },
+      {
+       "name": "ملف شرح مراجعة أربعة واحد | الـأسبوع الـأول | محمد صلاح 3ث",
+       "url": "https://files.coursatk.online/documents/content/98a256d5d2094b893bb48dfbd3d70f5644008c7e5e05.pdf",
+       "mime": "application/pdf",
+       "bytes": 22053827
+      },
+      {
+       "name": "ملف تدريبات الحصة | مراجعة 4.1 | الـأسبوع الـأول | محمد صلاح 3ث",
+       "url": "https://files.coursatk.online/documents/content/25fd4ff79e21020678a4377895cc5dc876d03eb75036.pdf",
+       "mime": "application/pdf",
+       "bytes": 2086162
+      },
+      {
+       "name": "تحليل شامل الـأسبوع الـأول | مراجعة 4X1 | محمد صلاح3ث",
+       "url": "https://files.coursatk.online/documents/content/82259109123b755506583f228efc8634f1681563ad6c.pdf",
+       "mime": "application/pdf",
+       "bytes": 2964888
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "subject": "اللغة العربية",
+   "teacher": "أ.محمد صلاح",
+   "title": "المحاضرة الثالثة عشرة",
+   "platform_title": "الشهر الرابع",
+   "lessons": [
+    {
+     "title": "المحاضرة الثالثة عشرة",
+     "videos": [
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-gn3n7t3kn5vz.html",
+       "label": "مقدمة المحاضرة الـثالثة عشرة – محمد صلاح 3 ث 🤎"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-mat549mrlluu.html",
+       "label": "النحو - الهمزة المتطرفة والمتفرقات - محمد صلاح 3ث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-akkt25ech7eu.html",
+       "label": "النحو - أسلوب التعجب - محمد صلاح 3ث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-a51rur9peoit.html",
+       "label": "البلاغة - أسلوب التوكيد والقصر - محمد صلاح 3ث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-16zellta6dma.html",
+       "label": "التعبير - نمط نهاية القصة - محمد صلاح 3ث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-j83gnevs7ijo.html",
+       "label": "تدريبات الحصة - المحاضرة الـثالثة عشرة - محمد صلاح 3ث"
+      },
+      {
+       "kind": "vm",
+       "url": "https://vidmoly.biz/embed-qnmf2kimj25l.html",
+       "label": "حــل الواجب _المحاضرة الثالثة عشرة _ محمد صلاح 3ث"
+      }
+     ],
+     "files": [
+      {
+       "name": "تحليل امتحان - المحاضرة الثالثة عشرة نموذج (أ) - محمد صلاح 3ث",
+       "url": "https://files.coursatk.online/documents/content/1b45837e055848873e2331fc029cb076a44614bfbeae.pdf",
+       "mime": "application/pdf",
+       "bytes": 285289
+      },
+      {
+       "name": "تحليل امتحان - المحاضرة الثالثة عشرة نموذج (ب) - محمد صلاح 3ث",
+       "url": "https://files.coursatk.online/documents/content/1adf114db98f5d34acfb388833ea8efa398116127c2d.pdf",
+       "mime": "application/pdf",
+       "bytes": 300153
+      },
+      {
+       "name": "تحليل امتحان - المحاضرة الثالثة عشرة نموذج (ج) - محمد صلاح 3ث",
+       "url": "https://files.coursatk.online/documents/content/3116f31ecdfef2aa40cae3b028132ccec3216ddcf9d2.pdf",
+       "mime": "application/pdf",
+       "bytes": 291530
+      },
+      {
+       "name": "ملف تحليل اختبر نفسك - المحاضرة الثالثة عشرة - محمد صلاح 3ث",
+       "url": "https://files.coursatk.online/documents/content/575d37589c03ca693dbb167f3aca6e3a9025f08922f1.pdf",
+       "mime": "application/pdf",
+       "bytes": 330124
+      },
+      {
+       "name": "ملف تحليل أسئلة الثانوية العامة - المحاضرة الثالثة عشرة - محمد صلاح 3ث",
+       "url": "https://files.coursatk.online/documents/content/73c68a119e23def12ffb8c56a41d2f4eb6ef06d90319.pdf",
+       "mime": "application/pdf",
+       "bytes": 207583
+      },
+      {
+       "name": "ملف نموذج الإجابة - المحاضرة الثالثة عشرة - محمد صلاح 3ث",
+       "url": "https://files.coursatk.online/documents/content/dd3cbcaac2f34e5fbdab0c4d0b1120b9cfb494598a21.pdf",
+       "mime": "application/pdf",
+       "bytes": 505270
+      },
+      {
+       "name": "ملف تحليل الواجب وكتيب المقالي - المحاضرة الثالثة عشرة - محمد صلاح 3ث",
+       "url": "https://files.coursatk.online/documents/content/e6dcc58d1ab314b0ee2a7785a4117a58ee409847971c.pdf",
+       "mime": "application/pdf",
+       "bytes": 887468
+      },
+      {
+       "name": "صفحات واجب المحاضرة الـثالثة عشرة - محمد صلاح 3ث",
+       "url": "https://files.coursatk.online/documents/content/c07de90ea6df402633695b3d1d4634909e31ef70e4e8.pdf",
+       "mime": "application/pdf",
+       "bytes": 110101
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
